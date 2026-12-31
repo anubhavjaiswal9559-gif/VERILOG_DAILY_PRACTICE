@@ -58,11 +58,15 @@ Daily-Verilog-RTL-Practice/
 │   ├── D_Flip_Flop/
 
 │   └── Counters/
+
 │
 ├── FSM/
+
 │   ├── Moore_Machine/
 
+
 │   ├── Mealy_Machine/
+
 
 │   └── Sequence_Detector/
 │
