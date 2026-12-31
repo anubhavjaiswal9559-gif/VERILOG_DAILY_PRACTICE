@@ -44,18 +44,26 @@ Daily-Verilog-RTL-Practice/
 
 │
 ├── Combinational_Logic/
+
 │   ├── AND_Gate/
+
 │   ├── Full_Adder/
+
 │   └── Multiplexer/
 │
 ├── Sequential_Logic/
+
 │   ├── SR_Flip_Flop/
+
 │   ├── D_Flip_Flop/
+
 │   └── Counters/
 │
 ├── FSM/
 │   ├── Moore_Machine/
+
 │   ├── Mealy_Machine/
+
 │   └── Sequence_Detector/
 │
 └── README.md
