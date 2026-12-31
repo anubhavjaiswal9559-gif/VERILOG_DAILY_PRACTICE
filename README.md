@@ -40,6 +40,8 @@ Xilinx Vivado	Design & Simulation
 Git & GitHub	Version Control
 Repository Structure
 Daily-Verilog-RTL-Practice/
+
+
 │
 ├── Combinational_Logic/
 │   ├── AND_Gate/
@@ -57,6 +59,8 @@ Daily-Verilog-RTL-Practice/
 │   └── Sequence_Detector/
 │
 └── README.md
+
+
 Practice Approach
 Each design includes:
 - Verilog RTL source code.
