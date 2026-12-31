@@ -74,6 +74,19 @@ Daily-Verilog-RTL-Practice/
 └── README.md
 
 
+Tools & Technologies
+
+Tool / Technology                                Application
+1. Verilog HDL                                    RTL Design
+
+2. Xilinx Vivado                                 RTL Development and Simulation
+
+3. QuestaSim                                      Functional Simulation and Verification    
+
+4. Cadence                                        VLSI Design and EDA Learning                                                          
+
+5. Git & GitHub                                    Version Control
+
 Practice Approach
 Each design includes:
 - Verilog RTL source code.
@@ -81,6 +94,11 @@ Each design includes:
 - Functional simulation.
 - Waveform verification.
 - Debugging and design analysis.
+
+Progress
+
+This repository is continuously updated with daily RTL implementations, testbenches, simulation results, and learning progress.
+
 Goal
 To build strong RTL design and functional verification skills through consistent hands-on practice and progress toward becoming an industry-ready RTL Design Engineer.
 
