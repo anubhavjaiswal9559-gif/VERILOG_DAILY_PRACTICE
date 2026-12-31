@@ -70,6 +70,7 @@ Daily-Verilog-RTL-Practice/
 
 │   └── Sequence_Detector/
 │
+
 └── README.md
 
 
