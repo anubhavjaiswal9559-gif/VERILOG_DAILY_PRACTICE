@@ -76,16 +76,16 @@ Daily-Verilog-RTL-Practice/
 
 Tools & Technologies
 
-Tool / Technology                                Application
-1. Verilog HDL                                    RTL Design
+Tool / Technology             |                   Application
+1. Verilog HDL        :-                            RTL Design
 
-2. Xilinx Vivado                                 RTL Development and Simulation
+2. Xilinx Vivado      :-                           RTL Development and Simulation
 
-3. QuestaSim                                      Functional Simulation and Verification    
+3. QuestaSim          :-                           Functional Simulation and Verification    
 
-4. Cadence                                        VLSI Design and EDA Learning                                                          
+4. Cadence            :-                           VLSI Design and EDA Learning                                                          
 
-5. Git & GitHub                                    Version Control
+5. Git & GitHub       :-                           Version Control
 
 Practice Approach
 Each design includes:
